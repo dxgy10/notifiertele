@@ -1,0 +1,9 @@
+# secrets and runtime data never go to GitHub
+.env
+.env.*
+!.env.example
+data/
+node_modules/
+*.log
+*.bak
+deploy/vps_deploy_key.pub

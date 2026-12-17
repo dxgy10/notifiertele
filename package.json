@@ -1,0 +1,21 @@
+{
+  "name": "lp-notifier-bot",
+  "version": "0.1.0",
+  "description": "Telegram notifier: Solana volume bot + Meteora DLMM new pool bot",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node --watch-path=./src --watch-path=./.env src/index.js",
+    "volume": "node src/index.js volume",
+    "dlmm": "node src/index.js dlmm",
+    "test-token": "node src/tools/checkToken.js",
+    "test-telegram": "node src/tools/testTelegram.js",
+    "start-once": "node src/index.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
